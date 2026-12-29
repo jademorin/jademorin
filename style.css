@@ -1,0 +1,295 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ps soulignement liens*/
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: white;
+  color: rgb(1, 1, 230);
+  height: 100vh;
+  
+  width: 100vw;
+  overflow: hidden;
+  display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+  position: relative;
+  z-index: 10;
+  background-color: white ;
+  width: 330px;
+  flex-shrink: 0; 
+  height: 100vh;
+  padding: 50px 40px 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-right: 2px solid rgb(1, 1, 230)
+}
+
+.nom-site {
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 5px;
+}
+
+.nom-site {
+  background: linear-gradient(90deg,
+    blue, orange, orange, blue);
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+
+.sous-titre-page {
+  font-size: 0.85rem;
+  opacity: 0.90;
+}
+
+/* Navigation */
+.menu {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.liens-menu {
+  font-size: 1rem;
+  transition: all 0.2s ease;
+  display: inline-block;
+}
+
+.liens-menu:hover,
+.liens-menu.lien-a {
+  font-weight: 700;
+  padding-left: 6px;
+}
+
+/* Langue */
+.langue {
+  margin-top: 18px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.langue-bouton {
+  cursor: pointer;
+  opacity: 0.5;
+}
+
+.langue-bouton.lien-a {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+/* Pied de page */
+.sidebar-note {
+  font-size: 0.75rem;
+  opacity: 0.6;
+}
+
+
+/* Galerie*/
+:root {
+  /* hauteur d'une ligne d'images */
+  --hauteur: calc((100vh - 96px) / 2);
+}
+
+.galerie {
+  flex-grow: 1;
+  min-width: 0;
+  height: 100vh;
+  padding: 40px 0 0 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.galerie-ligne {
+  display: flex;
+  gap: 16px;
+  height: var(--hauteur);
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+}
+
+.galerie-ligne::-webkit-scrollbar {
+  display: none;
+}
+
+
+/* interactions hover */
+.carte-img {
+  position: relative;
+  flex-shrink: 0;
+  height: var(--hauteur);
+  overflow: hidden;
+}
+
+.carte-img a {
+  display: block;
+}
+
+.projet-img {
+  height: var(--hauteur);
+  width: auto;
+  display: block;
+  transition: filter 0.4s ease, transform 0.4s ease;
+}
+
+
+/* flou */
+.carte-img:hover .projet-img {
+  filter: blur(8px) brightness(1.3);
+  transform: scale(1.1);
+}
+
+/* nom*/
+.nom-hover {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 80%;
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color:  rgb(66, 0, 81);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.carte-img:hover .nom-hover {
+  opacity: 1;
+}
+
+
+/* panneaux */
+.panneau {
+  position: fixed;
+  top: 0;
+  left: 320px;
+  width: 460px;
+  max-width: calc(100vw - 320px);
+  height: 100vh;
+  padding: 50px 40px;
+  background-color: rgb(8, 8, 181);
+  border-right: 1px solid rgba(0, 51, 153, 0.15);
+  z-index: 5;
+  overflow-y: auto;
+  transform: translateX(-100%);
+  visibility: hidden;
+  transition: transform 0.4s ease, visibility 0.4s;
+}
+
+.panneau.ouvert {
+  transform: translateX(0);
+  visibility: visible;
+}
+
+/* Bouton de fermeture */
+.fermer {
+  position: absolute;
+  top: 20px;
+  right: 24px;
+  background: none;
+  border: none;
+  font-family: inherit;
+  font-size: 1.8rem;
+  color: rgb(0, 51, 153);
+  cursor: pointer;
+}
+
+/* Titre du panneau */
+.titre-panneau {
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 36px;
+  color: whitesmoke;
+}
+
+/* Niveaux de texte */
+.cv-section {
+  margin-bottom: 36px;
+}
+
+.cv-titre {
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 14px;
+  color: whitesmoke;
+}
+
+.cv-date {
+  font-size: 0.78rem;
+  font-weight: 600;
+  opacity: 0.6;
+  margin-bottom: 2px;
+  color: whitesmoke;
+}
+
+.cv-info {
+  font-size: 0.88rem;
+  line-height: 1.6;
+  opacity: 0.9;
+  color: whitesmoke;
+}
+
+.cv-item {
+  margin-bottom: 18px;
+  color: whitesmoke;
+}
+
+.cv-liste {
+  list-style: none;
+  color: whitesmoke;
+}
+
+/* Liens dans les panneaux hover */
+.panneau a:hover {
+  text-decoration: underline;
+}
+
+.ref-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.ref-img:hover {
+  transform: rotate(-10deg) scale(0.8);
+}
+
+::selection {
+  background: var(orange);
+  color: orangered;
+}
+
+.carte-img,
+.visuel {
+  animation: apparition 0.8s ease both;
+}
+
+@keyframes apparition {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: none; }
+}
