@@ -288,13 +288,5 @@ body {
   color: rgb(21, 0, 159);
 }
 
-.carte-img,
-.visuel {
-  animation: apparition 0.8s ease both;
-}
 
-@keyframes apparition {
-  from { opacity: 0; transform: translateY(20px); }
-  to   { opacity: 1; transform: none; }
-}
 
