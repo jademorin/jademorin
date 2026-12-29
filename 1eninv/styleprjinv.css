@@ -1,0 +1,101 @@
+/* style pr projets */
+
+.page-projet {
+  --hauteur: calc(100vh - 80px);
+}
+
+.nom-site a {
+  display: block;
+}
+
+/*sidebar*/
+.page-projet .sidebar {
+  justify-content: flex-start;
+}
+
+.page-projet nav {
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+/* Niveaux de textes */
+.descr-bloc {
+  margin: 0;
+}
+
+.projet-titre {
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 6px;
+}
+
+.projet-soustitre {
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.projet-texte {
+  font-size: 0.8rem;
+  line-height: 1.6;
+  opacity: 0.9;
+  margin-bottom: 5px;
+}
+
+.projet-technique {
+  font-size: 0.72rem;
+  opacity: 0.6;
+}
+
+.projet-texte:hover {
+  color: rgb(21, 0, 159);
+}
+
+.projet-technique:hover {
+  color: rgb(21, 0, 159);
+}
+
+.projet-soustitre:hover {
+  color: rgb(21, 0, 159);
+}
+
+.projet-titre:hover {
+  color: rgb(21, 0, 159);
+}
+
+.fleches {
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+  font-size: 2.2rem;
+  margin-bottom: 0.2rem;
+  color: rgb(255, 122, 211);
+}
+
+.fleches a {
+  transition: transform 0.2s ease;
+}
+
+.fleches a:hover {
+  transform: scale(1.2);
+}
+
+.page-projet .galerie {
+  padding: 40px;
+}
+
+.visuel {
+  height: var(--hauteur);
+  width: auto;
+  flex-shrink: 0;
+  display: block;
+}
+
+.visuel:first-child {
+  margin-left: auto;
+}
+
+.visuel:last-child {
+  margin-right: auto;
+}

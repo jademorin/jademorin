@@ -1,0 +1,206 @@
+/* Version téléphone*/
+@media (max-width: 768px) {
+
+  body {
+    display: block;
+    height: auto;
+    width: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+
+
+  /*sidebar*/
+  .sidebar {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    min-width: 0;
+    height: auto;
+    padding: 14px 20px;
+    gap: 10px;
+    border-right: none;
+    border-bottom: 2px solid;
+  }
+
+  .nom-site {
+    font-size: 1.2rem;
+    margin-bottom: 2px;
+  }
+
+  .sous-titre-page {
+    display: inline;
+    font-size: 0.75rem;
+  }
+
+  .sous-titre-page + .sous-titre-page::before {
+    content: " · ";
+  }
+
+  /*menu*/
+  nav {
+    margin: 0;
+  }
+
+  .menu {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 6px 18px;
+  }
+
+  .liens-menu {
+    font-size: 0.9rem;
+  }
+
+  .liens-menu:hover,
+  .liens-menu.lien-a {
+    padding-left: 0;
+  }
+
+  .langue {
+    position: absolute;
+    top: 17px;
+    right: 20px;
+    margin: 0;
+  }
+
+  .sidebar-note {
+    display: none;
+  }
+
+
+  /* galerie */
+  .galerie {
+    height: auto;
+    padding: 20px;
+    gap: 24px;
+  }
+
+  .galerie-ligne {
+    flex-direction: column;
+    height: auto;
+    overflow: visible;
+    gap: 24px;
+  }
+
+  .carte-img {
+    height: auto;
+    width: 100%;
+  }
+
+  .projet-img {
+    width: 100%;
+    height: auto;
+  }
+
+  .carte-img:hover .projet-img,
+  .carte-img:active .projet-img {
+    filter: none;
+    transform: none;
+  }
+
+  .nom-hover {
+    position: static;
+    transform: none;
+    width: auto;
+    margin-top: 8px;
+    text-align: left;
+    font-size: 0.95rem;
+    color: inherit;
+    opacity: 1;
+  }
+
+  .panneau,
+  .panneau.ouvert {
+    transform: none;
+  }
+
+  .panneau {
+    top: var(--barre, 110px);
+    left: 0;
+    width: 100%;
+    max-width: 100%;
+    height: 0;
+    padding: 0 24px;
+    overflow: hidden;
+    border-right: none;
+    border-bottom: 0 solid;
+    z-index: 20;
+    transition: height 0.4s ease, padding 0.4s ease, visibility 0.4s;
+  }
+
+  .panneau.ouvert {
+    height: 66vh;
+    height: 66dvh;
+    max-height: calc(100vh - var(--barre, 110px) - 16px);
+    max-height: calc(100dvh - var(--barre, 110px) - 16px);
+    padding: 30px 24px;
+    overflow-y: auto;
+    border-bottom: 2px solid;
+  }
+
+  .titre-panneau {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    padding-right: 40px;
+  }
+
+  .fermer {
+    top: 8px;
+    right: 10px;
+    padding: 8px 12px;
+    color: inherit;
+  }
+
+  .fermer::before {
+    content: "×";
+  }
+
+
+  /* page projet */
+  .page-projet .sidebar {
+    position: relative;
+  }
+
+  .page-projet nav {
+    margin: 10px 0;
+  }
+
+  .descr-bloc {
+    margin: 0;
+  }
+
+  .fleches {
+    margin-top: 14px;
+    margin-bottom: 0;
+    font-size: 2rem;
+  }
+
+  .page-projet .galerie {
+    padding: 20px;
+  }
+
+  .visuel {
+    width: 100%;
+    height: auto;
+    margin: 0;
+  }
+
+  .visuel:first-child,
+  .visuel:last-child {
+    margin: 0;
+  }
+
+  .galerie,
+  .galerie-ligne,
+  .carte-img,
+  .projet-img,
+  .visuel {
+    touch-action: pan-y;
+  }
+
+  img {
+    -webkit-user-drag: none;
+    user-select: none;
+  }
+}
